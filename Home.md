@@ -12,12 +12,12 @@ This wiki is the community-maintained documentation archive for the **Open Netwo
 | Section | Description | Quick Link |
 | :--- | :--- | :--- |
 | 🚀 **Getting Started** | Prerequisites, building from source, and running in Docker or Kathará | [Getting ONOS](getting-onos-2130151) |
-| 📥 **Downloads** | Official releases, OVA appliances, and tarballs | [Downloads](onos/downloads) |
-| 📖 **Guides** | Developer, Administrator, and Contributor Guides | [Guides Index](onos/guides) |
-| 💡 **Tutorials** | Hands-on tutorials, SDN-IP, Optical, and P4 labs | [Tutorials Index](onos/tutorials) |
-| 📦 **Apps & Use Cases** | CORD, Segment Routing, Optical (ODTN), and Virtual BNG | [Apps & Use Cases](onos/apps-and-use-cases) |
-| 📋 **Release Notes** | Comprehensive release notes from Avocet (1.0) to 2.x | [Release Notes](release-notes) |
-| ❓ **FAQ & Links** | Frequently asked questions and helpful external references | [FAQ](onos/faq) • [Useful Links](onos/useful-links) |
+| 📥 **Downloads** | Official releases, OVA appliances, and tarballs | [Downloads](onos-downloads) |
+| 📖 **Guides** | Developer, Administrator, and Contributor Guides | [Guides Index](onos-guides) |
+| 💡 **Tutorials** | Hands-on tutorials, SDN-IP, Optical, and P4 labs | [Tutorials Index](onos-tutorials) |
+| 📦 **Apps & Use Cases** | CORD, Segment Routing, Optical (ODTN), and Virtual BNG | [Apps & Use Cases](onos-apps-and-use-cases) |
+| 📋 **Release Notes** | Comprehensive release notes from Avocet (1.0) to 2.x | [Release Notes](release-notes-2129999) |
+| ❓ **FAQ & Links** | Frequently asked questions and helpful external references | [FAQ](onos-faq) • [Useful Links](onos-useful-links) |
 
 ---
 

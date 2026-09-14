@@ -22,21 +22,21 @@ There is no content with the specified labels
 
 ## Recently Updated Pages
 
-* [SAFe: Smart Automation Framework](onos/new-projects/safe-smart-automation-framework.md "ONOS")
+* [SAFe: Smart Automation Framework](onos-new-projects-safe-smart-automation-framework "ONOS")
 
-  Aug 01, 2024 • updated by [Saritha Ramesh Thangaraju](https://wiki.onosproject.org/display/~Saritha) • [view change](onos/new-projects/safe-smart-automation-framework.md)
-* [New Projects](onos/new-projects.md "ONOS")
+  Aug 01, 2024 • updated by [Saritha Ramesh Thangaraju](https://wiki.onosproject.org/display/~Saritha) • [view change](onos-new-projects-safe-smart-automation-framework)
+* [New Projects](onos-new-projects "ONOS")
 
-  Jun 26, 2024 • updated by [David Ferguson](https://wiki.onosproject.org/display/~daf) • [view change](onos/new-projects.md)
-* [SAFe: Smart Automation Framework](onos/new-projects/safe-smart-automation-framework.md "ONOS")
+  Jun 26, 2024 • updated by [David Ferguson](https://wiki.onosproject.org/display/~daf) • [view change](onos-new-projects)
+* [SAFe: Smart Automation Framework](onos-new-projects-safe-smart-automation-framework "ONOS")
 
   Jun 26, 2024 • created by [David Ferguson](https://wiki.onosproject.org/display/~daf)
-* [Downloads](onos/downloads.md "ONOS")
+* [Downloads](onos-downloads "ONOS")
 
-  Mar 21, 2022 • updated by [Ray Milkey](https://wiki.onosproject.org/display/~ray) • [view change](onos/downloads.md)
-* [Downloads](onos/downloads.md "ONOS")
+  Mar 21, 2022 • updated by [Ray Milkey](https://wiki.onosproject.org/display/~ray) • [view change](onos-downloads)
+* [Downloads](onos-downloads "ONOS")
 
-  Jan 12, 2022 • updated by [Thomas Vachuska](https://wiki.onosproject.org/display/~tom) • [view change](onos/downloads.md)
+  Jan 12, 2022 • updated by [Thomas Vachuska](https://wiki.onosproject.org/display/~tom) • [view change](onos-downloads)
 
 [Show More](https://wiki.onosproject.org/plugins/recently-updated/changes.action?theme=concise&pageSize=5&startIndex=5&searchToken=10067&spaceKeys=ONOS&contentType=page)
 ![Please wait](https://raw.githubusercontent.com/wiki/bhuiyan-chafi/onos-classic/assets/wait-3.gif)

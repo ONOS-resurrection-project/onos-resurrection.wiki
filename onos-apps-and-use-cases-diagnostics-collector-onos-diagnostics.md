@@ -1,0 +1,3 @@
+# Diagnostics Collector (onos-diagnostics)
+
+See [ONOS Remote Admin Tools](onos-guides-administrator-guide-onos-remote-admin-tools) instead...

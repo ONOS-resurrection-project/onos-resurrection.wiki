@@ -2,7 +2,7 @@
 
 ## Overview
 
-This page contains information related to the work done by the (unofficial) ONOS documentation group. This page is intentionally separate from contributor information since it's more closely in line with a working group landing page (but the landing page for the docs is, and should be, [ONOS](index.md)).
+This page contains information related to the work done by the (unofficial) ONOS documentation group. This page is intentionally separate from contributor information since it's more closely in line with a working group landing page (but the landing page for the docs is, and should be, [ONOS](index)).
 
 ## Meetings
 

@@ -1,16 +1,6 @@
 ### [ONOS Classic Wiki](Home)
 
-🔍 [Search Wiki Online](https://andrea-campanella.github.io/onos-classic-wiki/)
-
----
-
-* [🏠 **Home**](Home)
-* [🚀 **Getting ONOS**](getting-onos-2130151)
-* [📥 **Downloads**](onos-downloads)
-* [📖 **Guides**](onos-guides)
-* [💡 **Tutorials**](onos-tutorials)
-* [📦 **Apps & Use Cases**](onos-apps-and-use-cases)
-* [📋 **Release Notes**](release-notes-2129999)
+[Search Wiki Online](https://andrea-campanella.github.io/onos-classic-wiki/)
 
 ---
 

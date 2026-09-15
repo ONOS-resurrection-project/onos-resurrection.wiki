@@ -3,7 +3,7 @@
 This wiki is the community-maintained documentation archive for the **Open Network Operating System (ONOS Classic)**, preserved and maintained for educational, research, and community development.
 
 > [!TIP]
-> 🔍 **Fast Search**: Looking for a specific term or API? Use the full-text searchable online mirror at **[https://andrea-campanella.github.io/onos-classic-wiki/](https://andrea-campanella.github.io/onos-classic-wiki/)**.
+> **Fast Search**: Looking for a specific term or API? Use the full-text searchable online mirror at **[https://andrea-campanella.github.io/onos-classic-wiki/](https://andrea-campanella.github.io/onos-classic-wiki/)**.
 
 ---
 
@@ -11,13 +11,13 @@ This wiki is the community-maintained documentation archive for the **Open Netwo
 
 | Section | Description | Quick Link |
 | :--- | :--- | :--- |
-| 🚀 **Getting Started** | Prerequisites, building from source, and running in Docker or Kathará | [Getting ONOS](getting-onos-2130151) |
-| 📥 **Downloads** | Official releases, OVA appliances, and tarballs | [Downloads](onos-downloads) |
-| 📖 **Guides** | Developer, Administrator, and Contributor Guides | [Guides Index](onos-guides) |
-| 💡 **Tutorials** | Hands-on tutorials, SDN-IP, Optical, and P4 labs | [Tutorials Index](onos-tutorials) |
-| 📦 **Apps & Use Cases** | CORD, Segment Routing, Optical (ODTN), and Virtual BNG | [Apps & Use Cases](onos-apps-and-use-cases) |
-| 📋 **Release Notes** | Comprehensive release notes from Avocet (1.0) to 2.x | [Release Notes](release-notes-2129999) |
-| ❓ **FAQ & Links** | Frequently asked questions and helpful external references | [FAQ](onos-faq) • [Useful Links](onos-useful-links) |
+| **Getting Started** | Prerequisites, building from source, and running in Docker or Kathará | [Getting ONOS](getting-onos-2130151) |
+| **Downloads** | Official releases, OVA appliances, and tarballs | [Downloads](onos-downloads) |
+| **Guides** | Developer, Administrator, and Contributor Guides | [Guides Index](onos-guides) |
+| **Tutorials** | Hands-on tutorials, SDN-IP, Optical, and P4 labs | [Tutorials Index](onos-tutorials) |
+| **Apps & Use Cases** | CORD, Segment Routing, Optical (ODTN), and Virtual BNG | [Apps & Use Cases](onos-apps-and-use-cases) |
+| **Release Notes** | Comprehensive release notes from Avocet (1.0) to 2.x | [Release Notes](release-notes-2129999) |
+| **FAQ & Links** | Frequently asked questions and helpful external references | [FAQ](onos-faq) • [Useful Links](onos-useful-links) |
 
 ---
 

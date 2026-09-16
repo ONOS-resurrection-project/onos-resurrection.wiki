@@ -448,7 +448,9 @@
 
 </details>
 
-* [Downloads](onos-downloads)
+<details>
+<summary><a href="/bhuiyan-chafi/onos-classic/wiki/onos-downloads"><b>Downloads</b></a></summary>
+</details>
 <details>
 <summary><b>FAQ</b></summary>
 
@@ -878,8 +880,13 @@
 
 </details>
 
-* [How-to articles](onos-how-to-articles)
-* [Overview](index)
+<details>
+<summary><a href="/bhuiyan-chafi/onos-classic/wiki/onos-how-to-articles"><b>How-to articles</b></a></summary>
+</details>
+
+<details>
+<summary><a href="/bhuiyan-chafi/onos-classic/wiki/index"><b>Overview</b></a></summary>
+</details>
 <details>
 <summary><b>New Projects</b></summary>
 
@@ -3825,7 +3832,9 @@
 
 </details>
 
-* [Useful Links](onos-useful-links)
+<details>
+<summary><a href="/bhuiyan-chafi/onos-classic/wiki/onos-useful-links"><b>Useful Links</b></a></summary>
+</details>
 <details>
 <summary><b>ONOS System Test</b></summary>
 
